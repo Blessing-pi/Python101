@@ -1,0 +1,2 @@
+#variable
+age= 23

@@ -1,0 +1,11 @@
+{
+    "name": "Ayo",
+    "age": 17,
+    "is_true": false,
+    "skills": ["python", "javascript", "flask", "solidify"],
+    "address": {
+        "city": "Lagos",
+        "country": "Nigeria"
+    }
+
+}

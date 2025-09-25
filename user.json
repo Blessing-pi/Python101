@@ -1,0 +1,9 @@
+{
+  "name": "Ayo",
+  "age": 17,
+  "is_student": false,
+  "skills": [
+    "python",
+    "javascript"
+  ]
+}
